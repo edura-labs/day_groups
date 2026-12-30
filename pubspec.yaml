@@ -1,0 +1,41 @@
+name: day_groups
+description: >-
+  Lists grouped under Today, Yesterday and dates, with headers that stick. Only builds the rows near the screen, and
+  stays right after midnight.
+version: 0.1.0
+homepage: https://github.com/edura-labs/day_groups
+repository: https://github.com/edura-labs/day_groups
+issue_tracker: https://github.com/edura-labs/day_groups/issues
+topics:
+  - list
+  - sliver
+  - sticky-header
+  - date
+  - ui
+
+screenshots:
+  - description: The header of the day being read stays at the top until the next one pushes it away.
+    path: doc/stick_light.webp
+  - description: A payment goes under Today, which becomes Yesterday at midnight.
+    path: doc/midnight_light.webp
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ">=5.0.0 <7.0.0"
+  flutter_test:
+    sdk: flutter
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
